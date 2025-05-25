@@ -31,7 +31,7 @@ Activity 4:
 
 Activity 5:
 
--- List all routes
+-- List all routes:   
   SELECT 
       ships.ship_name, 
       routes.start_location, 
@@ -42,7 +42,7 @@ Activity 5:
   JOIN 
       ships ON routes.ship_id = ships.ship_id;
 
--- Find the longest journey
+-- Find the longest journey:   
   SELECT 
       ships.ship_name, 
       routes.start_location, 
