@@ -1,5 +1,4 @@
 
-
 Activity 1 :
 
   SELECT name,rank FROM crew
