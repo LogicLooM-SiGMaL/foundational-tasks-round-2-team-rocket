@@ -12,4 +12,6 @@ codespace/workspaces
 
 Activity 3 :
 
-mkdir task1 #creates directory named task1
+mkdir task1   #Creates directory named task1
+
+cd task1   #Open task1 directory for changes
